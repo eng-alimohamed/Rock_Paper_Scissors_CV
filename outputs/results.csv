@@ -1,0 +1,10 @@
+Pipeline,BasePipeline,Features,PCA,OriginalDim,FeatureDim,PCAExplainedVar,Accuracy,Precision,Recall,F1-Score,CV_Acc_Mean,CV_Acc_Std,CV_F1_Mean,CV_F1_Std,TrainTime_s,PredTime_ms,PerImage_ms
+CNN (TensorFlow/Keras),CNN (TensorFlow/Keras),CNN,False,12288,12288,100.0,100.0,100.0,100.0,100.0,,,,,68.1255,1193.64,2.368
+HOG + Random Forest [PCA],HOG + Random Forest,HOG,True,1764,360,95.01,99.4,99.42,99.4,99.4,,,,,3.49,234.87,0.466
+HOG + Random Forest,HOG + Random Forest,HOG,False,1764,1764,100.0,99.21,99.22,99.21,99.21,,,,,7.0589,119.05,0.236
+LBP + SVM,LBP + SVM,LBP,False,256,256,100.0,97.62,97.73,97.62,97.62,,,,,18.8833,751.36,1.491
+ORB + Logistic Regression,ORB + Logistic Regression,ORB,False,100,100,100.0,97.42,97.42,97.42,97.42,,,,,0.2101,0.63,0.001
+ORB + Logistic Regression [PCA],ORB + Logistic Regression,ORB,True,100,84,95.06,97.22,97.23,97.22,97.21,,,,,0.2326,0.88,0.002
+SIFT + KNN [PCA],SIFT + KNN,SIFT,True,100,85,95.03,96.43,96.66,96.43,96.39,,,,,0.0057,40.74,0.081
+SIFT + KNN,SIFT + KNN,SIFT,False,100,100,100.0,96.03,96.35,96.03,95.99,,,,,0.0056,41.75,0.083
+LBP + SVM [PCA],LBP + SVM,LBP,True,256,127,95.07,95.63,95.83,95.63,95.63,,,,,13.6528,653.02,1.296
