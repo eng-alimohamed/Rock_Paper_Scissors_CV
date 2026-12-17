@@ -106,11 +106,6 @@ Technologies Used
 - TensorFlow / Keras
 - Matplotlib
 - CustomTkinter
-
-Contributors
-
-See "TEAM_DIVISION.md" (TEAM_DIVISION.md) for team members and their responsibilities.
-
 ---
 
 Computer Vision & Pattern Recognition Project
